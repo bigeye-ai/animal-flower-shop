@@ -112,7 +112,7 @@ animal-flower-shop/
 ## 🌐 在线访问
 
 网站已部署到 Manus，可通过以下链接访问：
-- [动物花店 - 治愈之森](https://3000-igms478wv2ov12sgi3npe-c2f6a380.us2.manus.computer)
+- [动物花店 - 治愈之森](https://animflower-x7smzjns.manus.space/)
 
 ## 🛠️ 开发指南
 
